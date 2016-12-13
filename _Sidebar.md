@@ -1,1 +1,1 @@
-![gallery-web-corona](gallery/gallery-web-corona.png)
+![gallery-web-corona](http://gallery/gallery-web-corona.png)
